@@ -9,6 +9,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # 复制项目代码
 COPY . .
-
+EXPOSE 8080
 # 启动机器人
 CMD ["python", "main.py"]
